@@ -1,0 +1,5 @@
+TAP version 13
+1..2
+ok 1 - QEMU -kernel machine=pc
+ok 2 - QEMU -kernel machine=q35
+# LINUXBOOT_CROSS PASS 2/2

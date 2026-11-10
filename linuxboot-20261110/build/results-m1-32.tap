@@ -1,0 +1,9 @@
+TAP version 13
+1..6
+ok 1 - serial start
+ok 2 - 32-bit entry
+ok 3 - boot_params ok
+ok 4 - handoff marker
+ok 5 - no linux runtime
+ok 6 - m1 pass marker
+# M1_32 PASS 6/6

@@ -1,0 +1,4 @@
+PASS
+linuxboot-pc rc=1 pass=True debugcon='SEGPR3'
+linuxboot-q35 rc=1 pass=True debugcon='SEGPR3'
+QEMU x86_load_linux always places a LOADED_HIGH protocol>=0x202 protected-mode image at 0x100000 and linuxboot_dma far-jumps to real-mode setup+0x200 (not startup_32/64). The 16-bit stub in boot/setup16.S collects e820, enters protected mode, relocates the image to code32_start (0x1000000), and jumps to startup_32.

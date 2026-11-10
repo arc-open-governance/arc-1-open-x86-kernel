@@ -1,0 +1,12 @@
+TAP version 13
+1..9
+ok 1 - base handoff still present
+ok 2 - ARC_M3_IDT_LOADED
+ok 3 - ARC_M3_UD_OK
+ok 4 - ARC_M3_DE_OK
+ok 5 - ARC_M3_GP_OK
+ok 6 - ARC_M3_PF_OK
+ok 7 - ARC_M3_DF_OK
+ok 8 - ARC_M2_GUARD_OK
+ok 9 - ARC_M3_PASS
+# M3 PASS 9/9

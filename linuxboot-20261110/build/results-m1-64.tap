@@ -1,0 +1,10 @@
+TAP version 13
+1..7
+ok 1 - loader lretq
+ok 2 - 64-bit entry
+ok 3 - identity map verified
+ok 4 - inherited CR3/GDT checked
+ok 5 - handoff marker
+ok 6 - no linux runtime
+ok 7 - m1 pass marker
+# M1_64 PASS 7/7

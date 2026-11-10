@@ -1,0 +1,9 @@
+TAP version 13
+1..6
+ok 1 - base unaffected
+ok 2 - worker A scheduled
+ok 3 - worker B scheduled
+ok 4 - offender killed
+ok 5 - other worker survived
+ok 6 - m5 pass
+# ISO-KERN-WRITE PASS 6/6

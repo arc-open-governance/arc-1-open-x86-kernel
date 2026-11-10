@@ -1,0 +1,7 @@
+TAP version 13
+1..4
+ok 1 - base handoff still present
+ok 2 - ARC_M2_WX_OK
+ok 3 - ARC_M2_NX_OK
+ok 4 - ARC_M2_PASS
+# M2 PASS 4/4

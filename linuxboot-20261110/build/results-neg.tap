@@ -1,0 +1,16 @@
+TAP version 13
+1..13
+ok 1 - corrupt HdrS does not hand off
+ok 2 - cmdline bad_magic refused
+ok 3 - synthetic overlap refused
+ok 4 - fw-1.01 stale e820 conflicts on 32-bit path
+ok 5 - fw-1.01 stale e820 conflicts on 64-bit path
+ok 6 - dirty sentinel refused
+ok 7 - e820 count of zero refused
+ok 8 - e820 count overflow refused
+ok 9 - wrapping e820 entry refused
+ok 10 - kernel load range not in usable RAM refused
+ok 11 - truncated setup / setup_sects refused
+ok 12 - 64-bit entry with paging off refused
+ok 13 - 64-bit entry with non-identity CR3 refused
+# NEG PASS 13/13

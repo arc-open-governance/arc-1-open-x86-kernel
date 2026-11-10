@@ -1,0 +1,10 @@
+TAP version 13
+1..7
+ok 1 - base unaffected
+ok 2 - worker A scheduled
+ok 3 - worker B scheduled
+ok 4 - offender killed
+ok 5 - other worker survived
+ok 6 - m5 pass
+ok 7 - ARC_M5_ISO_CMD=
+# ISO-PEER-READ PASS 7/7
